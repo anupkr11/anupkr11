@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="220" viewBox="0 0 540 220">
+<title>AuraTrip flight path</title>
+<rect width="540" height="220" rx="16" fill="#b8abff"/>
+<defs><pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#9685e3"/></pattern></defs>
+<rect width="540" height="220" rx="16" fill="url(#grid)"/>
+<circle cx="270" cy="110" r="92" fill="#f8f5ec" stroke="#19191c" stroke-width="3"/>
+<g transform="rotate(19 270 110)" fill="none" stroke="#19191c" stroke-width="2">
+<ellipse cx="270" cy="110" rx="49" ry="92"/><path d="M178 110H362M270 18V202M193 60Q270 88 347 60M193 160Q270 132 347 160"/></g>
+<path d="M77 164C155 44 233 226 421 54" stroke="#19191c" stroke-width="5" stroke-dasharray="9 8" fill="none"/>
+<circle cx="77" cy="164" r="10" fill="#ff6739" stroke="#19191c" stroke-width="4"/>
+<path d="M382 43L470 28 440 116 424 72Z" fill="#ff6739" stroke="#19191c" stroke-width="4" stroke-linejoin="round"/>
+<path d="M424 72L470 28" stroke="#19191c" stroke-width="4"/>
+</svg>

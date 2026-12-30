@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="220" viewBox="0 0 540 220">
+<title>EduLearn shared code editor</title>
+<rect width="540" height="220" rx="16" fill="#ff6739"/>
+<g transform="rotate(-5 270 110)">
+<rect x="99" y="36" width="360" height="166" rx="12" fill="#b53516"/>
+<rect x="90" y="26" width="360" height="166" rx="12" fill="#19191c"/>
+<g fill="#f6f5f0"><circle cx="113" cy="45" r="4"/><circle cx="127" cy="45" r="4"/><circle cx="141" cy="45" r="4"/></g>
+<path d="M90 62H450" stroke="#484848"/>
+<g stroke-width="9" stroke-linecap="round">
+<path stroke="#ff754b" d="M119 86h54m-54 76h25"/>
+<path stroke="#faf8eb" d="M192 86h100m-148 25h48m-48 25h92"/>
+<path stroke="#ab99fe" d="M209 111h124m-80 25h28"/>
+</g></g>
+<path id="pointer" d="M0 0L12 49 22 31 43 27Z" fill="#a995ff" stroke="#18181b" stroke-width="3" transform="translate(344 112)"/>
+<path d="M0 0L12 49 22 31 43 27Z" fill="#fffaf0" stroke="#18181b" stroke-width="3" transform="translate(140 124) rotate(18)"/>
+</svg>

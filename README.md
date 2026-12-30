@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-dark.svg">
-  <img src="./assets/profile.svg" width="100%" alt="Anup Kumar — Software Engineer in Bengaluru, India">
+  <img src="./assets/profile.svg" width="100%" alt="Anup Kumar — Software Developer in Bengaluru, India">
 </picture>
 
 <p align="center">
@@ -10,41 +10,61 @@
   <a href="mailto:anup94622@gmail.com">Email</a>
 </p>
 
-I build **backend services and real-time apps**. At **zMed Healthcare**, I automate device onboarding and build services that receive lab results over HL7. Outside work, I build tools for people to learn and practice interviews together.
+I’m Anup, a **software developer** in Bengaluru. I build full-stack web apps with React and Node.js, from the screens people use to the APIs and databases behind them.
 
-## Inside [WildlifeGuard](https://github.com/anupkr11/WildlifeGuard_)
+At **zMed Healthcare**, I build software that connects lab devices to hospital systems. In my own projects, I like working on shared experiences where people can write code, talk and learn together.
 
-**How do you show where wildlife activity is picking up without revealing where someone spotted an animal?**
+## Featured builds
 
-I group sightings into one-degree grid cells and count them by week. The public forecast leaves out cells with fewer than three sightings and never returns an animal’s exact coordinates.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-![Each of the first eight weeks has a weight of one. Each of the latest four has a weight of two.](assets/weights.svg)
+[![EduLearn — two people editing code together](assets/edulearn.svg)](https://edu-tech-alpha-two.vercel.app/)
 
-A sighting this week carries **twice the weight** of one from two months ago. I only show an estimate once a cell has at least six sightings across three or more weeks. Until then, visible cells show `Limited data`.
+### EduLearn
 
-[Read the forecast code →](https://github.com/anupkr11/WildlifeGuard-backend/blob/main/routes/forecast.ts) &nbsp; · &nbsp; [Open WildlifeGuard ↗](https://wildlife-guard-6rmu.vercel.app/)
+**500+ learners** use EduLearn to practice interviews and solve coding challenges. Students can join a video call and edit the same code together.
 
-## More projects
+`React` `WebRTC` `Yjs` `Node.js`
 
-| Project | What happens behind the scenes |
-| :--- | :--- |
-| **[EduLearn](https://github.com/anupkr11/EduTech)** · [Demo ↗](https://edu-tech-alpha-two.vercel.app/) | **500+ learners** practice coding and interviews. In [shared classrooms](https://github.com/anupkr11/EduTech_Backend/blob/main/src/rooms.js), Socket.IO carries edits and Yjs merges them so both students can type at once. |
-| **[ApnaPlatform](https://github.com/anupkr11/ApnaPlatform-main)** · [Preview ↗](https://github.com/anupkr11/ApnaPlatform-main/blob/main/docs/screenshots/room-directory.jpg) | When a candidate loses connection, [Firebase releases their seat](https://github.com/anupkr11/ApnaPlatform-main/blob/main/src/rooms.js). Live seat tracking cut interview room join conflicts by **50%**. |
-| **[AuraTrip AI](https://github.com/anupkr11/AuraTrip-AI)** · [Demo ↗](https://aura-trip-ai.vercel.app/) | [Four LangGraph agents](https://github.com/anupkr11/AuraTrip-AI_Backend/blob/main/src/graph/travelGraph.js) find flights, look up hotels, plan each day and assemble the final itinerary. |
-| **[TalentTracker](https://github.com/anupkr11/TalentTracker)** · [Demo ↗](https://talent-tracker-theta.vercel.app/) | Students track applications and interviews. Mentors review skill gaps, and admins oversee placements through role-based dashboards. |
+[Try it ↗](https://edu-tech-alpha-two.vercel.app/) · [Frontend](https://github.com/anupkr11/EduTech) · [Backend](https://github.com/anupkr11/EduTech_Backend)
 
-## Tools I use
+</td>
+<td width="50%" valign="top">
+
+[![AuraTrip AI — a flight path across a map](assets/auratrip.svg)](https://aura-trip-ai.vercel.app/)
+
+### AuraTrip AI
+
+Describe a trip and watch a **day-by-day itinerary** take shape. Four agents look up flights and hotels, plan activities and put it all together.
+
+`React` `LangGraph` `Groq` `SSE`
+
+[Try it ↗](https://aura-trip-ai.vercel.app/) · [Frontend](https://github.com/anupkr11/AuraTrip-AI) · [Backend](https://github.com/anupkr11/AuraTrip-AI_Backend)
+
+</td>
+</tr>
+</table>
+
+### More projects
+
+- **[ApnaPlatform](https://github.com/anupkr11/ApnaPlatform-main)** — Find a peer interview room and [see available seats](https://github.com/anupkr11/ApnaPlatform-main/blob/main/docs/screenshots/room-directory.jpg) before joining a call.
+- **[WildlifeGuard](https://wildlife-guard-6rmu.vercel.app/)** — Explore wildlife activity by region. The [forecast](https://github.com/anupkr11/WildlifeGuard-backend/blob/main/routes/forecast.ts) keeps exact sighting locations private.
+- **[TalentTracker](https://talent-tracker-theta.vercel.app/)** — Track job applications and interview progress in a [dashboard](https://github.com/anupkr11/TalentTracker) shared with mentors.
+
+## My toolkit
 
 **Languages** &nbsp; JavaScript · TypeScript · Java · Python · SQL<br>
-**Backend** &nbsp; Node.js · Express · Kafka · Redis · PostgreSQL · MongoDB<br>
-**Web** &nbsp; React · Next.js · Socket.IO · WebRTC · Yjs<br>
-**Deployment** &nbsp; AWS · Docker · Nginx · GitHub Actions
+**Frontend** &nbsp; React · Next.js · Redux Toolkit · Tailwind CSS<br>
+**Backend** &nbsp; Node.js · Express · Socket.IO · Kafka · Redis · PostgreSQL · MongoDB<br>
+**Infrastructure** &nbsp; AWS · Docker · Nginx · GitHub Actions
 
 <details>
 <summary><strong>Experience &amp; education</strong></summary>
 
-**zMed Healthcare · Software Engineer**<br>
-I work on zBox and deploy HL7 integrations for blood gas analyzers on AWS using Docker and Nginx.
+**Software Developer · zMed Healthcare**<br>
+I automate device onboarding with zBox and deploy services on AWS that receive blood gas analyzer results over HL7.
 
 **Full-Stack Engineer Trainee · AlmaBetter** (Oct 2025 – Aug 2026)<br>
 I led 5+ full-stack projects, integrated 10+ REST APIs, and helped cut recurring UI defects by 30%.

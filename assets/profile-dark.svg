@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1080" height="320" viewBox="0 0 1080 320">
-<title>Anup Kumar — Software Engineer, Bengaluru</title>
+<title>Anup Kumar — Software Developer, Bengaluru</title>
 <rect width="1080" height="320" rx="16" fill="#111113"/>
 <g fill="#f6f5f0">
 <g font-family="Consolas, monospace" font-size="18" letter-spacing="2">
@@ -9,7 +9,7 @@
 </g>
 <g font-family="Arial, sans-serif">
 <text x="43" y="168" font-size="99" font-weight="bold" letter-spacing="-5">Anup Kumar</text>
-<text x="49" y="217" font-size="34" letter-spacing="-1">Software Engineer</text>
+<text x="49" y="217" font-size="34" letter-spacing="-1">Software Developer</text>
 </g>
 </g>
 <polygon points="977,247 805,304 679,227 851,170" fill="#f6f5f0" stroke="#111113" stroke-width="1.4"/>
