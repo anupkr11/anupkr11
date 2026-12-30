@@ -1,4 +1,7 @@
-![Anup Kumar · Software Engineer in Bengaluru, India](assets/profile.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-dark.svg">
+  <img src="./assets/profile.svg" width="100%" alt="Anup Kumar — Software Engineer in Bengaluru, India">
+</picture>
 
 <p align="center">
   <a href="https://anupkr11.github.io/Anup_Portfolio/"><strong>Portfolio</strong></a> &nbsp; · &nbsp;
@@ -7,34 +10,84 @@
   <a href="mailto:anup94622@gmail.com">Email</a>
 </p>
 
-I build software that connects hospital devices to backend services. At **zMed Healthcare**, I work on **zBox**, which automates device onboarding, and on services that receive blood gas analyzer results over TCP/IP using HL7.
+I build **distributed backends and real-time web apps**. I’m especially interested in what happens when two people edit the same line of code, a hundred learners submit solutions, or two candidates try to grab the last seat in a room.
 
-I also build tools for people learning together. That work involves keeping a shared editor in sync, running code safely, and making sure two people can’t take the last seat in the same interview room.
+## Selected work
 
-## Selected projects
+<table>
+<tr>
+<td width="50%" valign="top">
 
-### [EduLearn](https://edu-tech-alpha-two.vercel.app/) · Collaborative coding
+### [EduLearn](https://github.com/anupkr11/EduTech)
 
-Over **500 learners** use EduLearn to practice interviews and solve coding problems. WebRTC handles live calls, Yjs keeps everyone’s edits in sync, and Docker isolates each code run.
+**500+ learners** practice interviews and code together. Yjs keeps edits in sync while Docker isolates each code run.
 
-[Try EduLearn ↗](https://edu-tech-alpha-two.vercel.app/) &nbsp;·&nbsp; [Frontend](https://github.com/anupkr11/EduTech) &nbsp;·&nbsp; [Backend](https://github.com/anupkr11/EduTech_Backend)
+`WebRTC` `Yjs` `Kafka` `Docker`
 
-| Project | What I built |
-| :--- | :--- |
-| **[WildlifeGuard](https://github.com/anupkr11/WildlifeGuard_)** · [Demo ↗](https://wildlife-guard-6rmu.vercel.app/) | A conservation platform for **1,000+ monthly users**, with role-based access and a forecasting model that reduced mean absolute error by **9.5%**. |
-| **[AuraTrip AI](https://github.com/anupkr11/AuraTrip-AI)** · [Demo ↗](https://aura-trip-ai.vercel.app/) | A trip planner that coordinates four agents with LangGraph and streams itinerary updates using live flight and web data. |
-| **[ApnaPlatform](https://github.com/anupkr11/ApnaPlatform-main)** | Peer interview rooms for 2–4 people. Tracking open seats in real time cut join conflicts by **50%**. |
-| **[TalentTracker](https://github.com/anupkr11/TalentTracker)** · [Demo ↗](https://talent-tracker-theta.vercel.app/) | Separate dashboards for students, mentors, and admins to track applications, interview progress, and skill gaps. |
+[Live demo ↗](https://edu-tech-alpha-two.vercel.app/) · [Backend](https://github.com/anupkr11/EduTech_Backend)
 
-## Tools I use
+</td>
+<td width="50%" valign="top">
+
+### [ApnaPlatform](https://github.com/anupkr11/ApnaPlatform-main)
+
+Candidates share invites and join small video rooms for mock interviews. Live seat tracking cut join conflicts by **50%**.
+
+`React` `Firebase` `Node.js`
+
+[Source code ↗](https://github.com/anupkr11/ApnaPlatform-main)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [AuraTrip AI](https://github.com/anupkr11/AuraTrip-AI)
+
+**Four agents** turn live flight data and web searches into a travel plan. Travelers see the itinerary take shape as results arrive.
+
+`LangGraph` `Groq` `SSE`
+
+[Live demo ↗](https://aura-trip-ai.vercel.app/) · [Backend](https://github.com/anupkr11/AuraTrip-AI_Backend)
+
+</td>
+<td width="50%" valign="top">
+
+### [WildlifeGuard](https://github.com/anupkr11/WildlifeGuard_)
+
+**1,000+ monthly users** explore wildlife conservation initiatives. A ridge regression model cut forecast error by **9.5%**.
+
+`TypeScript` `Express` `MongoDB`
+
+[Live demo ↗](https://wildlife-guard-6rmu.vercel.app/) · [Backend](https://github.com/anupkr11/WildlifeGuard-backend)
+
+</td>
+</tr>
+</table>
+
+Also built [TalentTracker](https://github.com/anupkr11/TalentTracker), a [placement dashboard](https://talent-tracker-theta.vercel.app/) for students, mentors, and administrators.
+
+## Experience
+
+**Software Engineer · zMed Healthcare**<br>
+I work on automated device onboarding with zBox and build AWS services that receive HL7 messages over TCP/IP from blood gas analyzers.
+
+**Full-Stack Engineer Trainee · AlmaBetter** (Oct 2025 – Aug 2026)<br>
+I led 5+ full-stack projects, integrated 10+ REST APIs, and helped cut recurring UI defects by 30%.
+
+**B.Tech · Computer Science & Engineering · VIT Bhopal** (2020 – 2024)<br>
+CGPA 8.49/10
+
+<details>
+<summary><strong>Full tech stack</strong></summary>
 
 - **Backend** · Node.js, Express, Kafka, Redis, PostgreSQL, MongoDB
 - **Web & real-time** · React, Next.js, Socket.IO, WebRTC, Yjs
 - **Infrastructure** · Docker, Nginx, GitHub Actions, AWS (EC2, S3, CloudWatch)
 - **Languages** · JavaScript, TypeScript, Java, Python, SQL
 
-## Background
+</details>
 
-At **AlmaBetter** (Oct 2025 – Aug 2026), I led 5+ full-stack projects as an engineering trainee and helped reduce recurring UI defects by **30%**. I earned my B.Tech in Computer Science and Engineering at **VIT Bhopal** in 2024 (8.49/10).
+---
 
 [LeetCode](https://leetcode.com/u/anup94622/) · [HackerRank](https://www.hackerrank.com/profile/anup94622) · [Practice solutions](https://github.com/anupkr11/LeetCode_Practice)
