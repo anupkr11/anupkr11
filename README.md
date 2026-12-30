@@ -10,81 +10,47 @@
   <a href="mailto:anup94622@gmail.com">Email</a>
 </p>
 
-I build **distributed backends and real-time web apps**. I’m especially interested in what happens when two people edit the same line of code, a hundred learners submit solutions, or two candidates try to grab the last seat in a room.
+I build **backend services and real-time apps**. At **zMed Healthcare**, I automate device onboarding and build services that receive lab results over HL7. Outside work, I build tools for people to learn and practice interviews together.
 
-## Selected work
+## Inside [WildlifeGuard](https://github.com/anupkr11/WildlifeGuard_)
 
-<table>
-<tr>
-<td width="50%" valign="top">
+**How do you show where wildlife activity is picking up without revealing where someone spotted an animal?**
 
-### [EduLearn](https://github.com/anupkr11/EduTech)
+I group sightings into one-degree grid cells and count them by week. The public forecast leaves out cells with fewer than three sightings and never returns an animal’s exact coordinates.
 
-**500+ learners** practice interviews and code together. Yjs keeps edits in sync while Docker isolates each code run.
+![Each of the first eight weeks has a weight of one. Each of the latest four has a weight of two.](assets/weights.svg)
 
-`WebRTC` `Yjs` `Kafka` `Docker`
+A sighting this week carries **twice the weight** of one from two months ago. I only show an estimate once a cell has at least six sightings across three or more weeks. Until then, visible cells show `Limited data`.
 
-[Live demo ↗](https://edu-tech-alpha-two.vercel.app/) · [Backend](https://github.com/anupkr11/EduTech_Backend)
+[Read the forecast code →](https://github.com/anupkr11/WildlifeGuard-backend/blob/main/routes/forecast.ts) &nbsp; · &nbsp; [Open WildlifeGuard ↗](https://wildlife-guard-6rmu.vercel.app/)
 
-</td>
-<td width="50%" valign="top">
+## More projects
 
-### [ApnaPlatform](https://github.com/anupkr11/ApnaPlatform-main)
+| Project | What happens behind the scenes |
+| :--- | :--- |
+| **[EduLearn](https://github.com/anupkr11/EduTech)** · [Demo ↗](https://edu-tech-alpha-two.vercel.app/) | **500+ learners** practice coding and interviews. In [shared classrooms](https://github.com/anupkr11/EduTech_Backend/blob/main/src/rooms.js), Socket.IO carries edits and Yjs merges them so both students can type at once. |
+| **[ApnaPlatform](https://github.com/anupkr11/ApnaPlatform-main)** · [Preview ↗](https://github.com/anupkr11/ApnaPlatform-main/blob/main/docs/screenshots/room-directory.jpg) | When a candidate loses connection, [Firebase releases their seat](https://github.com/anupkr11/ApnaPlatform-main/blob/main/src/rooms.js). Live seat tracking cut interview room join conflicts by **50%**. |
+| **[AuraTrip AI](https://github.com/anupkr11/AuraTrip-AI)** · [Demo ↗](https://aura-trip-ai.vercel.app/) | [Four LangGraph agents](https://github.com/anupkr11/AuraTrip-AI_Backend/blob/main/src/graph/travelGraph.js) find flights, look up hotels, plan each day and assemble the final itinerary. |
+| **[TalentTracker](https://github.com/anupkr11/TalentTracker)** · [Demo ↗](https://talent-tracker-theta.vercel.app/) | Students track applications and interviews. Mentors review skill gaps, and admins oversee placements through role-based dashboards. |
 
-Candidates share invites and join small video rooms for mock interviews. Live seat tracking cut join conflicts by **50%**.
+## Tools I use
 
-`React` `Firebase` `Node.js`
+**Languages** &nbsp; JavaScript · TypeScript · Java · Python · SQL<br>
+**Backend** &nbsp; Node.js · Express · Kafka · Redis · PostgreSQL · MongoDB<br>
+**Web** &nbsp; React · Next.js · Socket.IO · WebRTC · Yjs<br>
+**Deployment** &nbsp; AWS · Docker · Nginx · GitHub Actions
 
-[Source code ↗](https://github.com/anupkr11/ApnaPlatform-main)
+<details>
+<summary><strong>Experience &amp; education</strong></summary>
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### [AuraTrip AI](https://github.com/anupkr11/AuraTrip-AI)
-
-**Four agents** turn live flight data and web searches into a travel plan. Travelers see the itinerary take shape as results arrive.
-
-`LangGraph` `Groq` `SSE`
-
-[Live demo ↗](https://aura-trip-ai.vercel.app/) · [Backend](https://github.com/anupkr11/AuraTrip-AI_Backend)
-
-</td>
-<td width="50%" valign="top">
-
-### [WildlifeGuard](https://github.com/anupkr11/WildlifeGuard_)
-
-**1,000+ monthly users** explore wildlife conservation initiatives. A ridge regression model cut forecast error by **9.5%**.
-
-`TypeScript` `Express` `MongoDB`
-
-[Live demo ↗](https://wildlife-guard-6rmu.vercel.app/) · [Backend](https://github.com/anupkr11/WildlifeGuard-backend)
-
-</td>
-</tr>
-</table>
-
-Also built [TalentTracker](https://github.com/anupkr11/TalentTracker), a [placement dashboard](https://talent-tracker-theta.vercel.app/) for students, mentors, and administrators.
-
-## Experience
-
-**Software Engineer · zMed Healthcare**<br>
-I work on automated device onboarding with zBox and build AWS services that receive HL7 messages over TCP/IP from blood gas analyzers.
+**zMed Healthcare · Software Engineer**<br>
+I work on zBox and deploy HL7 integrations for blood gas analyzers on AWS using Docker and Nginx.
 
 **Full-Stack Engineer Trainee · AlmaBetter** (Oct 2025 – Aug 2026)<br>
 I led 5+ full-stack projects, integrated 10+ REST APIs, and helped cut recurring UI defects by 30%.
 
 **B.Tech · Computer Science & Engineering · VIT Bhopal** (2020 – 2024)<br>
 CGPA 8.49/10
-
-<details>
-<summary><strong>Full tech stack</strong></summary>
-
-- **Backend** · Node.js, Express, Kafka, Redis, PostgreSQL, MongoDB
-- **Web & real-time** · React, Next.js, Socket.IO, WebRTC, Yjs
-- **Infrastructure** · Docker, Nginx, GitHub Actions, AWS (EC2, S3, CloudWatch)
-- **Languages** · JavaScript, TypeScript, Java, Python, SQL
 
 </details>
 
