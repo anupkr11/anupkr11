@@ -1,0 +1,37 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260" role="img" aria-labelledby="title">
+  <title id="title">Anup Kumar · Software Engineer · Bengaluru, India</title>
+  <defs>
+    <radialGradient id="sky" cx="80%" cy="45%" r="72%">
+      <stop stop-color="#104248"/><stop offset="1" stop-color="#091424"/>
+    </radialGradient>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="10" r="1" fill="#82c7ce" opacity=".23"/>
+    </pattern>
+    <linearGradient id="glass" x2="1" y2="1">
+      <stop stop-color="#338c96"/><stop offset="1" stop-color="#102c47"/>
+    </linearGradient>
+    <g id="server" stroke="#60ded4" stroke-linejoin="round" stroke-width="1.5">
+      <path fill="#103549" d="M-92 0v20l92 44V44z"/>
+      <path fill="#0b2137" d="M92 0v20L0 64V44z"/>
+      <path fill="url(#glass)" d="M-92 0 0-44 92 0 0 44Z"/>
+      <path d="M-78 17l24 11" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="75" cy="18" r="2" fill="#baffde"/>
+      <circle cx="65" cy="23" r="2" fill="#baffde"/>
+    </g>
+  </defs>
+  <rect width="1000" height="260" rx="18" fill="url(#sky)"/>
+  <rect width="1000" height="260" rx="18" fill="url(#dots)"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="52" y="67" fill="#69f4ce" font-size="16" font-weight="bold" letter-spacing="3">SOFTWARE ENGINEER</text>
+    <text x="48" y="150" fill="#f4f9ff" font-size="80" font-weight="bold" letter-spacing="-3">Anup Kumar</text>
+    <text x="53" y="204" fill="#bed5e6" font-size="23">Bengaluru, India</text>
+  </g>
+  <g fill="none" stroke="#60ead0" stroke-width="3" stroke-linejoin="round">
+    <path d="M555 133h38l10-15 10 30 15-68 16 100 13-47h65m130 0h51l23-23h28"/>
+    <circle cx="550" cy="133" r="5"/><circle cx="959" cy="110" r="5"/>
+  </g>
+  <use xlink:href="#server" x="790" y="168"/>
+  <use xlink:href="#server" x="790" y="121"/>
+  <use xlink:href="#server" x="790" y="74"/>
+  <path d="M763 74h54m-27-13v26" stroke="#98ffe0" stroke-width="9"/>
+</svg>
